@@ -5,14 +5,6 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Monz Creative School — AVGC Animation, VFX, Gaming & Comics" },
-      { name: "description", content: "Learn Animation, VFX, Gaming, and Comics from industry mentors at Monz Creative School. Build a real studio portfolio." },
-      { property: "og:title", content: "Monz Creative School — AVGC Animation, VFX, Gaming & Comics" },
-      { property: "og:description", content: "Studio-grade AVGC courses in Animation, VFX, Gaming & Comics at Monz Creative School." },
-    ],
-  }),
   component: Home,
 });
 

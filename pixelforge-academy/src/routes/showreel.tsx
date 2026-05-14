@@ -3,13 +3,6 @@ import { Play, ArrowRight } from "lucide-react";
 import { PageShell } from "@/components/page-shell";
 
 export const Route = createFileRoute("/showreel")({
-  head: () => ({
-    meta: [
-      { title: "Showreel — Monz Creative School" },
-      { name: "description", content: "Student & alumni reels from Monz Creative School — AVGC Animation, VFX, Gaming and Comics." },
-      { property: "og:title", content: "Showreel — Monz Creative School" },
-    ],
-  }),
   component: ShowreelPage,
 });
 

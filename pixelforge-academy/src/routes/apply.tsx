@@ -4,13 +4,6 @@ import { Sparkles, Check } from "lucide-react";
 import { PageShell } from "@/components/page-shell";
 
 export const Route = createFileRoute("/apply")({
-  head: () => ({
-    meta: [
-      { title: "Apply — Monz Creative School" },
-      { name: "description", content: "Apply for the next Monz Creative School cohort. Limited seats — AVGC Animation, VFX, Gaming & Comics." },
-      { property: "og:title", content: "Apply — Monz Creative School" },
-    ],
-  }),
   component: ApplyPage,
 });
 

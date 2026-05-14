@@ -3,12 +3,6 @@ import { useEffect, useRef, useState } from "react";
 import Matter from "matter-js";
 
 export const Route = createFileRoute("/antigravity")({
-  head: () => ({
-    meta: [
-      { title: "Google Antigravity" },
-      { name: "description", content: "A physics-enabled Google homepage clone — move your mouse and watch gravity take over." },
-    ],
-  }),
   component: Antigravity,
 });
 
