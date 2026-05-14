@@ -1,25 +1,24 @@
 import { Link } from "@tanstack/react-router";
-import { Sparkles, Instagram, Youtube, Twitter, Github, Mail, MapPin, ArrowRight } from "lucide-react";
+import { Zap, Instagram, Youtube, Twitter, Linkedin, Mail, MapPin, ArrowRight } from "lucide-react";
 
-const gifs = [
-  "https://media.giphy.com/media/3o7TKsQ8Xb3qFnPQXm/giphy.gif",
-  "https://media.giphy.com/media/l0HlNQ03J5JxX6lva/giphy.gif",
-  "https://media.giphy.com/media/3o7aTskHEUdgCQAXde/giphy.gif",
-  "https://media.giphy.com/media/xT9IgG50Fb7Mi0prBC/giphy.gif",
-  "https://media.giphy.com/media/3oz8xKaR836UJOYeOc/giphy.gif",
-  "https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif",
+const showcaseItems = [
+  { bg: "bg-gradient-to-br from-pink-500/40 to-violet-600/40", label: "Animation" },
+  { bg: "bg-gradient-to-br from-cyan-500/40 to-blue-600/40", label: "VFX" },
+  { bg: "bg-gradient-to-br from-yellow-400/40 to-orange-500/40", label: "Gaming" },
+  { bg: "bg-gradient-to-br from-violet-500/40 to-pink-500/40", label: "Comics" },
+  { bg: "bg-gradient-to-br from-orange-500/40 to-red-500/40", label: "Motion" },
+  { bg: "bg-gradient-to-br from-cyan-400/40 to-violet-500/40", label: "3D" },
 ];
 
 export function SiteFooter() {
   return (
     <footer className="mt-32">
-      {/* GIF strip header */}
+      {/* Discipline strip */}
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid grid-cols-3 gap-2 overflow-hidden rounded-3xl md:grid-cols-6">
-          {gifs.map((g, i) => (
-            <div key={i} className="relative aspect-square overflow-hidden">
-              <img src={g} alt="" className="h-full w-full object-cover transition hover:scale-110" loading="lazy" />
-              <div className="absolute inset-0 bg-gradient-to-t from-background/70 to-transparent" />
+          {showcaseItems.map((item, i) => (
+            <div key={i} className={`relative aspect-square overflow-hidden rounded-2xl ${item.bg} flex items-end p-3`}>
+              <span className="font-display text-xs font-bold text-white/80 uppercase tracking-widest">{item.label}</span>
             </div>
           ))}
         </div>
@@ -32,7 +31,7 @@ export function SiteFooter() {
           <div className="relative grid items-center gap-6 md:grid-cols-[1fr_auto]">
             <div>
               <h3 className="font-display text-2xl font-bold text-primary-foreground md:text-4xl">
-                Get studio drops in your inbox.
+                Get AVGC updates in your inbox.
               </h3>
               <p className="mt-2 text-sm text-primary-foreground/80">
                 New tutorials, mentor sessions and cohort openings. Once a week. No spam.
@@ -59,22 +58,22 @@ export function SiteFooter() {
           <div className="md:col-span-2">
             <Link to="/" className="flex items-center gap-2">
               <div className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-hero shadow-glow">
-                <Sparkles className="h-5 w-5 text-primary-foreground" />
+                <Zap className="h-5 w-5 text-primary-foreground fill-current" />
               </div>
               <span className="font-display text-xl font-bold">
-                Pixel<span className="text-gradient">Forge</span>
+                Monz<span className="text-gradient"> Creative</span>
               </span>
             </Link>
             <p className="mt-4 max-w-sm text-sm text-muted-foreground">
-              Where storytellers, animators, and digital artists are forged.
-              Live mentorship, studio-grade curriculum, real industry portfolios.
+              India's premier AVGC school — where animators, VFX artists, game designers
+              and comic creators are forged with live mentorship and studio-grade curriculum.
             </p>
             <div className="mt-5 space-y-2 text-sm text-muted-foreground">
-              <p className="flex items-center gap-2"><Mail className="h-4 w-4 text-orange" /> hello@pixelforge.academy</p>
-              <p className="flex items-center gap-2"><MapPin className="h-4 w-4 text-orange" /> Bengaluru · Mumbai · Online</p>
+              <p className="flex items-center gap-2"><Mail className="h-4 w-4 text-orange" /> hello@monzcreative.in</p>
+              <p className="flex items-center gap-2"><MapPin className="h-4 w-4 text-orange" /> Bengaluru · Hyderabad · Online</p>
             </div>
             <div className="mt-6 flex gap-3">
-              {[Instagram, Youtube, Twitter, Github].map((Icon, i) => (
+              {[Instagram, Youtube, Twitter, Linkedin].map((Icon, i) => (
                 <a key={i} href="#" aria-label="social" className="grid h-10 w-10 place-items-center rounded-xl glass transition hover:-translate-y-0.5 hover:shadow-glow">
                   <Icon className="h-4 w-4" />
                 </a>
@@ -94,7 +93,7 @@ export function SiteFooter() {
           <div>
             <h4 className="mb-4 text-sm font-semibold uppercase tracking-widest text-muted-foreground">Studio</h4>
             <ul className="space-y-2 text-sm">
-              <li><a href="#" className="transition hover:text-orange">About</a></li>
+              <li><a href="#" className="transition hover:text-orange">About Monz</a></li>
               <li><a href="#" className="transition hover:text-orange">Mentors</a></li>
               <li><a href="#" className="transition hover:text-orange">Careers</a></li>
               <li><Link to="/antigravity" className="transition hover:text-orange">Antigravity</Link></li>
@@ -111,7 +110,7 @@ export function SiteFooter() {
           </div>
         </div>
         <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-border/60 pt-6 text-xs text-muted-foreground md:flex-row">
-          <p>© {new Date().getFullYear()} PixelForge Academy. Crafted with pixels & passion.</p>
+          <p>© {new Date().getFullYear()} Monz Creative School. Crafted with passion & pixels.</p>
           <p>Privacy · Terms · Code of Conduct</p>
         </div>
       </div>

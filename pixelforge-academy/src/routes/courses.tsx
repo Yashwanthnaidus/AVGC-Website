@@ -5,8 +5,9 @@ import { PageShell } from "@/components/page-shell";
 export const Route = createFileRoute("/courses")({
   head: () => ({
     meta: [
-      { title: "Explore Courses — PixelForge Academy" },
-      { name: "description", content: "Browse all flagship tracks: 3D, VFX, motion, game art, 2D, and filmmaking." },
+      { title: "Explore Courses — Monz Creative School" },
+      { name: "description", content: "Browse all flagship AVGC tracks: 3D Animation, VFX, Motion Graphics, Game Art, 2D Animation and Filmmaking at Monz Creative School." },
+      { property: "og:title", content: "Explore Courses — Monz Creative School" },
     ],
   }),
   component: CoursesPage,

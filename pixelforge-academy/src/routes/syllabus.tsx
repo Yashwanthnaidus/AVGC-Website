@@ -5,8 +5,9 @@ import { PageShell } from "@/components/page-shell";
 export const Route = createFileRoute("/syllabus")({
   head: () => ({
     meta: [
-      { title: "Syllabus — PixelForge Academy" },
-      { name: "description", content: "Module-by-module breakdown of the PixelForge studio curriculum." },
+      { title: "Syllabus — Monz Creative School" },
+      { name: "description", content: "Module-by-module breakdown of the Monz Creative School AVGC studio curriculum. 26 weeks of live studio-grade training." },
+      { property: "og:title", content: "Syllabus — Monz Creative School" },
     ],
   }),
   component: SyllabusPage,

@@ -5,8 +5,9 @@ import { PageShell } from "@/components/page-shell";
 export const Route = createFileRoute("/showreel")({
   head: () => ({
     meta: [
-      { title: "Showreel — PixelForge Academy" },
-      { name: "description", content: "Student & alumni reels from the PixelForge studio." },
+      { title: "Showreel — Monz Creative School" },
+      { name: "description", content: "Student & alumni reels from Monz Creative School — AVGC Animation, VFX, Gaming and Comics." },
+      { property: "og:title", content: "Showreel — Monz Creative School" },
     ],
   }),
   component: ShowreelPage,

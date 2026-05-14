@@ -7,10 +7,10 @@ import { SiteFooter } from "@/components/site-footer";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "PixelForge Academy — Multimedia & Animation School" },
-      { name: "description", content: "Learn 3D animation, motion graphics, VFX and game art from industry mentors. Build a real studio portfolio with PixelForge." },
-      { property: "og:title", content: "PixelForge Academy — Multimedia & Animation School" },
-      { property: "og:description", content: "Studio-grade courses in animation, VFX, motion design and game art." },
+      { title: "Monz Creative School — AVGC Animation, VFX, Gaming & Comics" },
+      { name: "description", content: "Learn Animation, VFX, Gaming, and Comics from industry mentors at Monz Creative School. Build a real studio portfolio." },
+      { property: "og:title", content: "Monz Creative School — AVGC Animation, VFX, Gaming & Comics" },
+      { property: "og:description", content: "Studio-grade AVGC courses in Animation, VFX, Gaming & Comics at Monz Creative School." },
     ],
   }),
   component: Home,
@@ -39,15 +39,15 @@ function Home() {
           <div className="relative z-10">
             <span className="inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 text-xs font-medium tracking-wide text-muted-foreground">
               <span className="h-2 w-2 rounded-full bg-[var(--brand-pink)] animate-pulse" />
-              Admissions open · Batch 2026
+              Admissions open · AVGC Batch 2026
             </span>
             <h1 className="mt-6 font-display text-5xl font-bold leading-[1.05] md:text-7xl">
-              Forge worlds <br />
-              <span className="text-gradient">in pixels & motion.</span>
+              Create worlds <br />
+              <span className="text-gradient">in AVGC & beyond.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg text-muted-foreground">
-              A creative academy for the next generation of animators, VFX artists,
-              motion designers and game makers. Mentored by people who actually ship.
+              India's premier AVGC school for animators, VFX artists,
+              game designers and comic creators. Mentored by people who actually ship.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <Link to="/courses" className="group inline-flex items-center gap-2 rounded-full bg-gradient-hero px-6 py-3 font-semibold text-primary-foreground shadow-glow transition hover:-translate-y-0.5">
@@ -128,16 +128,16 @@ function Home() {
             </div>
           </div>
           <div>
-            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[var(--brand-pink)]">About PixelForge</span>
+            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[var(--brand-pink)]">About Monz Creative</span>
             <h2 className="mt-3 font-display text-4xl font-bold md:text-5xl">
               Not a school. <br />
-              <span className="text-gradient">A working studio.</span>
+              <span className="text-gradient">A creative studio.</span>
             </h2>
             <p className="mt-6 text-muted-foreground">
               We treat every cohort like a production house. You'll work on real
               briefs, in real teams, on real deadlines — guided by mentors who
-              shipped at Pixar, DNEG and Riot. By month six, you don't have a
-              certificate. You have a reel.
+              shipped at top studios across India and globally. By month six, you
+              don't have a certificate. You have a reel.
             </p>
             <ul className="mt-8 space-y-4">
               {[
@@ -211,10 +211,10 @@ function Home() {
           <div className="relative grid gap-8 md:grid-cols-[1fr_auto] md:items-center">
             <div>
               <h3 className="font-display text-3xl font-bold text-primary-foreground md:text-5xl">
-                Your reel is waiting.<br/>Let's go build it.
+                Your AVGC career starts here.<br/>Let's build it together.
               </h3>
               <p className="mt-3 max-w-xl text-primary-foreground/80">
-                Join the next cohort. Limited seats — applications close in 14 days.
+                Join the next Monz cohort. Limited seats — applications close in 14 days.
               </p>
             </div>
             <Link to="/apply" className="inline-flex items-center justify-center gap-2 rounded-full bg-background px-8 py-4 font-semibold text-foreground shadow-card transition hover:-translate-y-0.5">
